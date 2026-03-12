@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Maquis du Val – Cocody, Abidjan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ══ NAVIGATION ══ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Le <span>Maquis</span> du Val</a>
+  <ul class="nav-links">
+    <li><a href="#about">Histoire</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#ambiance">Ambiance</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#reservation" class="nav-cta">Réserver</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">✦ Cocody, Abidjan · Depuis toujours ✦</p>
+    <h1 class="hero-title">Le <span>Maquis</span><br>du Val</h1>
+    <p class="hero-subtitle">L'âme de la cuisine ivoirienne</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Découvrir le menu</a>
+      <a href="#reservation" class="btn-secondary">Réserver une table</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- ══ BANDEAU DÉFILANT ══ -->
+<div class="strip">
+  <div class="strip-inner">
+    <span class="strip-item">Sauce Graine <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Kedjenou de Poulet <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Poisson Capitaine Braisé <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Foutou Banane <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Attiéké & Alloco <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Gouagouassou <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Sauce Graine <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Kedjenou de Poulet <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Poisson Capitaine Braisé <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Foutou Banane <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Attiéké & Alloco <span class="strip-dot">✦</span></span>
+    <span class="strip-item">Gouagouassou <span class="strip-dot">✦</span></span>
+  </div>
+</div>
+
+<!-- ══ À PROPOS ══ -->
+<section id="about">
+  <div class="about-text reveal">
+    <p class="section-label">✦ Notre histoire</p>
+    <h2 class="section-title">Un <em>sanctuaire</em><br>de saveurs<br>authentiques</h2>
+    <p>Au cœur du quartier diplomatique de Cocody, le Maquis du Val est bien plus qu'un restaurant — c'est une institution. Blotti derrière la Maison du PDCI-RDA, dans l'écrin paisible de la Rue Sainte-Marie, ce lieu incarne depuis des décennies l'art de vivre ivoirien dans toute sa splendeur.</p>
+    <p>Entre le charme naturel du maquis traditionnel et le raffinement d'un établissement haut de gamme, nous avons su créer un espace unique où diplomates, cadres, familles et célébrités se retrouvent autour de plats qui racontent une histoire — celle de la Côte d'Ivoire.</p>
+    <div class="about-stats">
+      <div class="stat"><div class="stat-num">2K+</div><div class="stat-label">Avis Google</div></div>
+      <div class="stat"><div class="stat-num">4★</div><div class="stat-label">Note moyenne</div></div>
+      <div class="stat"><div class="stat-num">7j/7</div><div class="stat-label">Ouvert toute la semaine</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Saveurs ivoiriennes</div></div>
+    </div>
+  </div>
+  <div class="about-image reveal" style="transition-delay:0.2s">
+    <img class="about-img-main" src="images/Une photo du restaurant avec des blancs.jpeg" alt="Ambiance Maquis du Val" />
+    <img class="about-img-accent" src="images/la terrasse du maquis2.jpeg" alt="Terrasse du Maquis du Val" />
+    <div class="about-badge"><span>N°1</span><span>Cocody<br>Abidjan</span></div>
+  </div>
+</section>
+
+<!-- ══ MENU ══ -->
+<section id="menu">
+  <div class="menu-header reveal">
+    <p class="section-label">✦ Notre carte</p>
+    <h2 class="section-title">Des plats <em>d'exception</em></h2>
+    <p>Cuisine ivoirienne authentique · Prix entre 6 000 et 15 000 FCFA</p>
+  </div>
+
+  <div class="menu-tabs">
+    <button class="tab-btn active" onclick="switchTab('soupes')">Soupes & Sauces</button>
+    <button class="tab-btn" onclick="switchTab('grillades')">Grillades</button>
+    <button class="tab-btn" onclick="switchTab('signatures')">Plats Signatures</button>
+    <button class="tab-btn" onclick="switchTab('accompagnements')">Accompagnements</button>
+  </div>
+
+  <!-- Soupes & Sauces -->
+  <div class="menu-grid active" id="tab-soupes">
+    <div class="menu-item reveal" data-plat-id="sauce-graine" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Sauce Graine</div><div class="item-desc">Sauce à base de noix de palme fraîches, mijotée longuement avec viande ou poisson. Servie avec foutou igname ou banane.</div><div class="item-price">8 000 FCFA</div><span class="item-tag">Incontournable</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="gouagouassou" style="transition-delay:0.1s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Gouagouassou</div><div class="item-desc">Soupe traditionnelle riche et parfumée aux herbes et épices locales, préparée selon la recette ancestrale du terroir.</div><div class="item-price">7 500 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="kpala" style="transition-delay:0.2s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Kpala</div><div class="item-desc">Sauce gluante caractéristique, à la fois douce et profonde. Un incontournable pour les amateurs de cuisine authentique.</div><div class="item-price">7 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="sauce-arachide" style="transition-delay:0.3s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Sauce Arachide</div><div class="item-desc">Sauce crémeuse à base de pâte d'arachide, accompagnée de viande tendre. Généreuse et réconfortante.</div><div class="item-price">8 500 FCFA</div><span class="item-tag">Favori des clients</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="sauce-dah" style="transition-delay:0.4s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Sauce Dah</div><div class="item-desc">Préparation à base de feuilles de dah (oseille de Guinée), avec une saveur unique légèrement acidulée et veloutée.</div><div class="item-price">7 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="soupe-legumes" style="transition-delay:0.5s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Soupe Légumes</div><div class="item-desc">Bouillon savoureux composé de légumes frais du marché, relevé d'épices locales. Légère et nourrissante.</div><div class="item-price">6 000 FCFA</div></div>
+    </div>
+  </div>
+
+  <!-- Grillades -->
+  <div class="menu-grid" id="tab-grillades">
+    <div class="menu-item reveal" data-plat-id="poulet-braise" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Poulet Braisé</div><div class="item-desc">Poulet mariné aux épices ivoiriennes, grillé à la braise sur charbon de bois. Juteux, fumé, irrésistible.</div><div class="item-price">9 000 FCFA</div><span class="item-tag">Best-seller</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="capitaine-braise" style="transition-delay:0.1s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Poisson Capitaine Braisé</div><div class="item-desc">Capitaine entier grillé à la braise, accompagné d'alloco et d'une sauce pimentée maison. Fraîcheur garantie.</div><div class="item-price">12 000 FCFA</div><span class="item-tag">Spécialité</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="carpe-braisee" style="transition-delay:0.2s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Carpe Braisée</div><div class="item-desc">Carpe fraîche grillée avec un assaisonnement délicat d'herbes et d'épices, servie avec de l'attiéké maison.</div><div class="item-price">10 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="tilapia-braise" style="transition-delay:0.3s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Tilapia Braisé</div><div class="item-desc">Tilapia grillé à la perfection, célèbre pour sa chair fine et délicate. Accompagné au choix d'alloco ou d'attiéké.</div><div class="item-price">9 500 FCFA</div><span class="item-tag">Très apprécié</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="brochettes-boeuf" style="transition-delay:0.4s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Brochettes de Bœuf</div><div class="item-desc">Morceaux de bœuf marinés et grillés sur brochette. Tendre et savoureux, servis avec sauce pimentée.</div><div class="item-price">8 500 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="poulet-yassa" style="transition-delay:0.5s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Poulet Yassa</div><div class="item-desc">Poulet mijoté dans une sauce oignons-citron, une recette sénégalaise adoptée avec amour par la cuisine ivoirienne.</div><div class="item-price">9 000 FCFA</div></div>
+    </div>
+  </div>
+
+  <!-- Plats Signatures -->
+  <div class="menu-grid" id="tab-signatures">
+    <div class="menu-item reveal" data-plat-id="kedjenou-poulet" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Kedjenou de Poulet</div><div class="item-desc">Poulet cuit à l'étouffée dans une canari avec tomates, piment, aubergines et épices. La signature absolue du Val.</div><div class="item-price">11 000 FCFA</div><span class="item-tag">Signature</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="kedjenou-queue-boeuf" style="transition-delay:0.1s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Kedjenou Queue de Bœuf</div><div class="item-desc">Version royale du kedjenou avec une queue de bœuf fondante, mijotée longuement dans ses propres sucs.</div><div class="item-price">13 000 FCFA</div><span class="item-tag">Prestige</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="foutou-banane-sauce-graine" style="transition-delay:0.2s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Foutou Banane + Sauce Graine</div><div class="item-desc">La combinaison légendaire : foutou de banane plantain pilé à la perfection avec la sauce graine maison.</div><div class="item-price">9 000 FCFA</div><span class="item-tag">Légendaire</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="kabato" style="transition-delay:0.3s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Kabato</div><div class="item-desc">Pâte à base de maïs ou de manioc, accompagnée d'une sauce riche. Un plat de terroir qui réchauffe l'âme.</div><div class="item-price">7 500 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="garba-prestige" style="transition-delay:0.4s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Garba Prestige</div><div class="item-desc">Attiéké accompagné de thon braisé et sa sauce tomate pimentée. Élevé au rang de gastronomie chez le Val.</div><div class="item-price">8 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="plat-du-jour" style="transition-delay:0.5s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Plat du Jour</div><div class="item-desc">Composition du chef selon les arrivages du marché. Demandez au service pour la création du jour.</div><div class="item-price">Selon marché</div><span class="item-tag">Exclusif</span></div>
+    </div>
+  </div>
+
+  <!-- Accompagnements -->
+  <div class="menu-grid" id="tab-accompagnements">
+    <div class="menu-item reveal" data-plat-id="attieke-maison" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Attiéké Maison</div><div class="item-desc">Semoule de manioc fraîche, préparée artisanalement. Légère, parfumée et irrésistible.</div><div class="item-price">1 500 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="alloco" style="transition-delay:0.1s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Alloco</div><div class="item-desc">Bananes plantains mûres frites dans l'huile à la perfection : dorées dehors, fondantes dedans.</div><div class="item-price">1 500 FCFA</div><span class="item-tag">Incontournable</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="foutou-igname" style="transition-delay:0.2s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Foutou Igname</div><div class="item-desc">Igname pilée soigneusement jusqu'à obtenir une texture lisse et élastique. Accompagne toutes les sauces.</div><div class="item-price">2 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="riz-blanc" style="transition-delay:0.3s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Riz Blanc</div><div class="item-desc">Riz cuit à la vapeur, moelleux et parfait pour accompagner les sauces et grillades.</div><div class="item-price">1 000 FCFA</div></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="bissap-maison" style="transition-delay:0.4s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Bissap Maison</div><div class="item-desc">Boisson à base de fleurs d'hibiscus, fraîche et légèrement sucrée. La boisson maison incontournable.</div><div class="item-price">1 500 FCFA</div><span class="item-tag">Très apprécié</span></div>
+    </div>
+    <div class="menu-item reveal" data-plat-id="gnamakoudji" style="transition-delay:0.5s" onclick="openPlatModal(this)">
+      <div class="item-img-wrap"></div>
+      <div class="item-body"><div class="item-name">Gnamakoudji</div><div class="item-desc">Boisson au gingembre frais, légèrement épicée et revigorante. Une tradition ivoirienne à savourer.</div><div class="item-price">1 500 FCFA</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AMBIANCE ══ -->
+<section id="ambiance">
+  <div class="ambiance-inner">
+    <div class="ambiance-gallery reveal">
+      <img class="gal-img" src="images/La terrasse su maquis.jpeg"                   alt="La terrasse du Maquis du Val" />
+      <img class="gal-img" src="images/le restaurant vue du bas.jpeg"                alt="Vue du restaurant" />
+      <img class="gal-img" src="images/la feuille du restaurant.jpeg"               alt="Menu du restaurant" />
+    </div>
+    <div class="ambiance-text reveal" style="transition-delay:0.2s">
+      <p class="section-label">✦ Notre espace</p>
+      <h2 class="section-title">Une <em>atmosphère</em><br>unique</h2>
+      <p>Le Maquis du Val vous accueille dans un cadre spacieux et aéré, alliant l'authenticité des appatams traditionnels à un confort moderne. Un lieu où l'on prend le temps de vivre, de partager et de savourer.</p>
+      <div class="services-list">
+        <div class="service-item"><div class="service-icon">🅿️</div><div class="service-label"><strong>Parking Sécurisé</strong>Disponible sur place</div></div>
+        <div class="service-item"><div class="service-icon">🍱</div><div class="service-label"><strong>À emporter</strong>Service disponible</div></div>
+        <div class="service-item"><div class="service-icon">👥</div><div class="service-label"><strong>Groupes & Affaires</strong>Réservation possible</div></div>
+        <div class="service-item"><div class="service-icon">🌿</div><div class="service-label"><strong>Appatams</strong>Espace extérieur ombragé</div></div>
+        <div class="service-item"><div class="service-icon">📅</div><div class="service-label"><strong>Ouvert 7j/7</strong>Dès 8h du matin</div></div>
+        <div class="service-item"><div class="service-icon">🏆</div><div class="service-label"><strong>+2 000 avis</strong>Note 4/5 Google</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AVIS CLIENTS ══ -->
+<section id="avis">
+  <div class="avis-header reveal">
+    <p class="section-label">✦ Ce qu'ils en disent</p>
+    <h2 class="section-title" style="color:var(--creme)">L'avis de nos <em>convives</em></h2>
+  </div>
+  <div class="avis-grid">
+    <div class="avis-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">"Une expérience au top du top ! Le Maquis du Val, c'est bien plus qu'un simple resto : c'est une ambiance, une chaleur, une explosion de saveurs ivoiriennes comme on les aime."</p>
+      <div class="avis-author">MiwaTassadit</div><div class="avis-date">Avril 2025</div>
+    </div>
+    <div class="avis-card reveal" style="transition-delay:0.15s">
+      <div class="stars">★★★★☆</div>
+      <p class="avis-text">"Le repas était bon et bien servi. Mention spéciale au foutou banane et aux allocos. La sauce graine était parfaite, comme chez ma grand-mère à Yamoussoukro."</p>
+      <div class="avis-author">Souleyman B.</div><div class="avis-date">Février 2024</div>
+    </div>
+    <div class="avis-card reveal" style="transition-delay:0.3s">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">"Awesome restaurant. I was visiting Ivory Coast for 3 days and happened to go for dinner. Food was so tasty and service was great! I really enjoyed the food and look forward to coming back."</p>
+      <div class="avis-author">James K. — Visiteur international</div><div class="avis-date">2024</div>
+    </div>
+    <div class="avis-card reveal" style="transition-delay:0.45s">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">"Great selection of local food. Service isn't the best but their food will make you forget about that. I loved their kedjenou and Foutou Sauce Graine. Magnifique !"</p>
+      <div class="avis-author">Aminata D.</div><div class="avis-date">2024</div>
+    </div>
+    <div class="avis-card reveal" style="transition-delay:0.6s">
+      <div class="stars">★★★★★</div>
+      <p class="avis-text">"Le bissap maison est incroyable. Et le tilapia bien grillé... parfait ! Le cadre est agréable, avec les appatams. On se sent vraiment dans un maquis de luxe."</p>
+      <div class="avis-author">Awa K.</div><div class="avis-date">Mars 2025</div>
+    </div>
+    <div class="avis-card reveal" style="transition-delay:0.75s">
+      <div class="stars">★★★★☆</div>
+      <p class="avis-text">"Depuis des années, je reviens toujours ici. La qualité est constante, les plats sont généreux et l'accueil reste chaleureux. Le Maquis du Val, c'est une institution d'Abidjan."</p>
+      <div class="avis-author">Jean-Marc T.</div><div class="avis-date">Janvier 2025</div>
+    </div>
+  </div>
+  <div class="avis-total reveal">
+    <span>✦ Plus de 2 144 avis · Note moyenne 4/5 sur Google ✦</span>
+  </div>
+</section>
+
+<!-- ══ RÉSERVATION ══ -->
+<section id="reservation">
+  <div class="resa-text reveal">
+    <p class="section-label">✦ Réservation</p>
+    <h2 class="section-title">Réservez<br>votre <em>table</em></h2>
+    <p>Pour un déjeuner d'affaires, un dîner en famille ou une occasion spéciale, le Maquis du Val vous accueille dans un cadre exceptionnel. Contactez-nous pour organiser votre moment parfait.</p>
+    <div class="resa-info">
+      <div class="resa-info-item">
+        <div class="resa-info-icon">📍</div>
+        <div><div class="resa-info-label">Adresse</div><div class="resa-info-val">Rue Sainte-Marie (A50)<br>Cocody Val Doyen 2 / Cocody Ambassades<br>Abidjan, Côte d'Ivoire</div></div>
+      </div>
+      <div class="resa-info-item">
+        <div class="resa-info-icon">🕒</div>
+        <div><div class="resa-info-label">Horaires</div><div class="resa-info-val">Lun & Dim : 08h00 – 18h00<br>Mar – Sam : 08h00 – 23h00</div></div>
+      </div>
+      <div class="resa-info-item">
+        <div class="resa-info-icon">📞</div>
+        <div><div class="resa-info-label">Téléphone</div><div class="resa-info-val"><a href="tel:+2252722440464">+225 27 22 44 04 64</a><br><a href="tel:+2250707089633">+225 07 07 08 96 33</a></div></div>
+      </div>
+      <div class="resa-info-item">
+        <div class="resa-info-icon">🌐</div>
+        <div><div class="resa-info-label">Site Web</div><div class="resa-info-val"><a href="http://maquisduval-ci.com" target="_blank">maquisduval-ci.com</a></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="resa-form reveal" style="transition-delay:0.2s">
+    <div class="form-title">Formulaire de réservation</div>
+    <div class="form-row">
+      <div class="form-group"><label>Prénom & Nom</label><input type="text" placeholder="Votre nom complet" /></div>
+      <div class="form-group"><label>Téléphone</label><input type="tel" placeholder="+225 00 00 00 00 00" /></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Date</label><input type="date" /></div>
+      <div class="form-group"><label>Heure</label><input type="time" /></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nombre de personnes</label>
+        <select>
+          <option>1 personne</option><option>2 personnes</option><option>3 – 4 personnes</option>
+          <option>5 – 8 personnes</option><option>9 – 15 personnes</option><option>Groupe (15+)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Occasion</label>
+        <select>
+          <option>Déjeuner / Dîner</option><option>Repas d'affaires</option>
+          <option>Anniversaire</option><option>Repas en famille</option><option>Autre</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group"><label>Message (optionnel)</label><textarea placeholder="Précisez vos besoins particuliers, allergies, préférences..."></textarea></div>
+    <button class="form-submit" onclick="submitForm()">Envoyer la demande</button>
+    <p class="form-note">Nous vous confirmerons votre réservation dans les plus brefs délais via WhatsApp ou téléphone.</p>
+  </div>
+</section>
+
+<!-- ══ CARTE GOOGLE MAPS ══ -->
+<div id="localisation">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.1!2d-3.998!3d5.334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc3ebd884ebc2d7%3A0x5660521829b2c487!2sMaquis%20du%20Val!5e0!3m2!1sfr!2sci!4v1700000000000!5m2!1sfr!2sci" allowfullscreen="" loading="lazy"></iframe>
+  <div class="map-overlay-label">
+    <h3>Maquis du Val</h3>
+    <p>Rue Sainte-Marie, Cocody<br>Abidjan, Côte d'Ivoire</p>
+    <a href="https://maps.google.com/?q=Maquis+du+Val+Cocody+Abidjan" target="_blank">Ouvrir dans Google Maps →</a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo-f">Le <span>Maquis</span> du Val</div>
+      <p>Une institution de la gastronomie ivoirienne depuis des décennies. Authenticité, chaleur et excellence au cœur de Cocody Ambassades.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#about">Notre histoire</a></li>
+        <li><a href="#menu">Le menu</a></li>
+        <li><a href="#ambiance">L'ambiance</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Horaires</h4>
+      <p>Lun & Dim<br>08h00 – 18h00</p><br>
+      <p>Mar – Sam<br>08h00 – 23h00</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Rue Sainte-Marie, A50<br>Cocody Ambassades<br>Abidjan, CI<br><br>
+        <a href="tel:+2252722440464">+225 27 22 44 04 64</a><br>
+        <a href="tel:+2250707089633">+225 07 07 08 96 33</a><br><br>
+        <a href="http://maquisduval-ci.com" target="_blank">maquisduval-ci.com</a>
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Le Maquis du Val. Tous droits réservés.</p>
+    <p class="credits">COCODY · ABIDJAN · CÔTE D'IVOIRE</p>
+  </div>
+</footer>
+
+<!-- ══ BOUTON WHATSAPP ══ -->
+<a href="https://wa.me/2250707089633?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20table%20au%20Maquis%20du%20Val." class="wa-btn" target="_blank" title="Réserver via WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<!-- ══ MODAL DÉTAIL PLAT ══ -->
+<div class="plat-overlay" id="platOverlay" onclick="closePlatModal(event)">
+  <div class="plat-modal" id="platModal">
+    <button class="plat-close" onclick="closePlatModal(null, true)">✕</button>
+    <div id="platHeroImg"></div>
+    <span class="plat-category-badge" id="platCategory"></span>
+    <div class="plat-body">
+      <p class="plat-tag-line" id="platTagLine">✦ Spécialité Maison</p>
+      <h2 class="plat-title" id="platTitle"></h2>
+      <div class="plat-divider"></div>
+      <p class="plat-description" id="platDesc"></p>
+      <div class="plat-meta">
+        <div class="plat-meta-item">
+          <div class="plat-meta-label">Prix</div>
+          <div class="plat-meta-val" id="platPrice"></div>
+        </div>
+        <div class="plat-meta-item">
+          <div class="plat-meta-label">Catégorie</div>
+          <div class="plat-meta-val small" id="platCatLabel"></div>
+        </div>
+        <div class="plat-meta-item">
+          <div class="plat-meta-label">Disponibilité</div>
+          <div class="plat-meta-val small">Tous les jours</div>
+        </div>
+      </div>
+      <div class="plat-actions">
+        <button class="btn-commander" onclick="toggleOrderForm()">
+          🛒 Commander ce plat
+        </button>
+      </div>
+
+      <!-- ══ FORMULAIRE DE COMMANDE ══ -->
+      <div class="order-form-wrap" id="orderFormWrap">
+        <div class="order-form-header">
+          <p class="order-form-title">Finaliser ma commande</p>
+          <p class="order-form-sub">Remplissez vos informations — nous vous confirmons par WhatsApp</p>
+        </div>
+
+        <!-- Étape 1 : Quantité + Note -->
+        <div class="order-section">
+          <p class="order-section-label">① Votre commande</p>
+          <div class="order-plat-recap" id="orderPlatRecap"></div>
+          <div class="order-row">
+            <div class="order-group">
+              <label>Quantité</label>
+              <div class="qty-control">
+                <button onclick="changeQty(-1)">−</button>
+                <span id="qtyVal">1</span>
+                <button onclick="changeQty(1)">+</button>
+              </div>
+            </div>
+            <div class="order-group" style="flex:2">
+              <label>Instructions spéciales</label>
+              <input type="text" id="orderNote" placeholder="Sans piment, sauce à part…" />
+            </div>
+          </div>
+          <div class="order-total-line">
+            <span>Total estimé</span>
+            <span class="order-total-price" id="orderTotal">—</span>
+          </div>
+        </div>
+
+        <!-- Étape 2 : Coordonnées -->
+        <div class="order-section">
+          <p class="order-section-label">② Vos coordonnées</p>
+          <div class="order-row">
+            <div class="order-group">
+              <label>Prénom & Nom *</label>
+              <input type="text" id="orderName" placeholder="Kouamé Aya" />
+            </div>
+            <div class="order-group">
+              <label>Téléphone *</label>
+              <input type="tel" id="orderPhone" placeholder="+225 07 00 00 00 00" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Étape 3 : Livraison ou sur place -->
+        <div class="order-section">
+          <p class="order-section-label">③ Mode de réception</p>
+          <div class="delivery-options">
+            <label class="delivery-opt" id="optSurPlace">
+              <input type="radio" name="delivery" value="sur-place" checked onchange="toggleDelivery('sur-place')" />
+              <div class="delivery-opt-card active">
+                <span class="delivery-icon">🪑</span>
+                <div>
+                  <strong>Sur place</strong>
+                  <small>Dîner au restaurant</small>
+                </div>
+              </div>
+            </label>
+            <label class="delivery-opt" id="optEmporter">
+              <input type="radio" name="delivery" value="emporter" onchange="toggleDelivery('emporter')" />
+              <div class="delivery-opt-card">
+                <span class="delivery-icon">🥡</span>
+                <div>
+                  <strong>À emporter</strong>
+                  <small>Récupérer au restaurant</small>
+                </div>
+              </div>
+            </label>
+            <label class="delivery-opt" id="optLivraison">
+              <input type="radio" name="delivery" value="livraison" onchange="toggleDelivery('livraison')" />
+              <div class="delivery-opt-card">
+                <span class="delivery-icon">🛵</span>
+                <div>
+                  <strong>Livraison</strong>
+                  <small>À domicile · Cocody & environs</small>
+                </div>
+              </div>
+            </label>
+          </div>
+
+          <!-- Zone adresse (cachée par défaut) -->
+          <div class="delivery-address-wrap" id="deliveryAddressWrap" style="display:none">
+            <div class="delivery-zone-info" id="deliveryZoneInfo">
+              <span>📍</span>
+              <span>Livraison disponible dans un rayon de <strong>10 km</strong> autour du restaurant (Cocody, Plateau, Marcory, Treichville, Yopougon...)</span>
+            </div>
+            <div class="order-row">
+              <div class="order-group" style="flex:2">
+                <label>Adresse de livraison *</label>
+                <input type="text" id="orderAddress" placeholder="Quartier, rue, repère visible..." />
+              </div>
+              <div class="order-group">
+                <label>Commune</label>
+                <select id="orderCommune">
+                  <option value="">Choisir...</option>
+                  <option value="Cocody">Cocody ✅</option>
+                  <option value="Plateau">Plateau ✅</option>
+                  <option value="Marcory">Marcory ✅</option>
+                  <option value="Treichville">Treichville ✅</option>
+                  <option value="Adjamé">Adjamé ✅</option>
+                  <option value="Yopougon">Yopougon ✅</option>
+                  <option value="Abobo">Abobo ⚠️ (selon distance)</option>
+                  <option value="Autre">Autre commune ❌</option>
+                </select>
+              </div>
+            </div>
+            <div class="delivery-fee-note" id="deliveryFeeNote"></div>
+          </div>
+        </div>
+
+        <!-- Étape 4 : Paiement -->
+        <div class="order-section">
+          <p class="order-section-label">④ Moyen de paiement</p>
+          <div class="payment-options">
+            <label class="payment-opt">
+              <input type="radio" name="payment" value="wave" checked />
+              <div class="payment-card">
+                <span class="payment-logo wave-logo">W</span>
+                <div><strong>Wave</strong><small>Paiement mobile</small></div>
+              </div>
+            </label>
+            <label class="payment-opt">
+              <input type="radio" name="payment" value="mtn-momo" />
+              <div class="payment-card">
+                <span class="payment-logo mtn-logo">MTN</span>
+                <div><strong>MTN Mobile Money</strong><small>Paiement mobile</small></div>
+              </div>
+            </label>
+            <label class="payment-opt">
+              <input type="radio" name="payment" value="orange-money" />
+              <div class="payment-card">
+                <span class="payment-logo orange-logo">OM</span>
+                <div><strong>Orange Money</strong><small>Paiement mobile</small></div>
+              </div>
+            </label>
+            <label class="payment-opt">
+              <input type="radio" name="payment" value="especes" />
+              <div class="payment-card">
+                <span class="payment-logo cash-logo">💵</span>
+                <div><strong>Espèces</strong><small>À la réception</small></div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Bouton soumettre -->
+        <div class="order-submit-wrap">
+          <button class="btn-submit-order" onclick="submitOrder()">
+            Confirmer ma commande via WhatsApp
+            <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:currentColor;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </button>
+          <p class="order-submit-note">En cliquant, vous serez redirigé sur WhatsApp avec votre commande pré-remplie. Notre équipe vous confirmera dans les plus brefs délais.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Plats similaires -->
+    <div class="plat-similaires">
+      <p class="similaires-title">✦ Vous aimerez aussi</p>
+      <div class="similaires-grid" id="similairesGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SCRIPTS ══ -->
+<script src="script.js"></script>
+
+</body>
+</html>
